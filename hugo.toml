@@ -20,7 +20,7 @@ capitalizeListTitles = false
 
 [params]
   author = "Kyle Engibous"
-  info = "Cloud Architect and DevOps enthusiast"
+  info = "Director of Engineering, Agentic Operations at Zywave"
   description = "Kyle Engibous personal website"
   keywords = ["blog", "developer", "personal", "kubernetes", "devops"]
   avatar = "images/avatar.jpg"
